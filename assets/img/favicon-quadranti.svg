@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Public Economics and AI for Policy Analysis</title>
+  <path fill="#D3D1CF" d="M1 1h14v14H1Z"/>
+  <path fill="#812231" d="M17 1a14 14 0 0 1 14 14H17ZM1 17h14v14A14 14 0 0 1 1 17Z"/>
+  <path fill="#AA8B53" d="M17 17h14a14 14 0 0 1-14 14Z"/>
+  <g fill="none" stroke-width="1.75">
+    <path d="M8 8H24V24" stroke="#812231"/>
+    <path d="M17 8H24V15" stroke="#FFF"/>
+  </g>
+  <circle cx="8" cy="8" r="2.75" fill="#812231"/>
+  <circle cx="24" cy="8" r="2.5" fill="#FFF"/>
+  <circle cx="24" cy="24" r="2.5" fill="#812231"/>
+</svg>
