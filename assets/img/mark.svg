@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img">
-<title>Public Economics and AI for Policy Analysis</title>
-<rect x="3" y="3" width="42" height="42" fill="#fff"/><rect x="27" y="3" width="18" height="19" fill="#822433"/><rect x="3" y="31" width="24" height="14" fill="#005866"/><path d="M27 3V45M27 22H45M3 31H27" fill="none" stroke="#1a1a1a" stroke-width="2"/><rect x="3" y="3" width="42" height="42" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
+  <title>Public Economics and AI for Policy Analysis</title>
+  <path d="M2 2h28v28H2Z" fill="#D3D1CF"/>
+  <path d="M34 2a28 28 0 0 1 28 28H34Z" fill="#812231"/>
+  <path d="M2 34h28v28A28 28 0 0 1 2 34Z" fill="#812231"/>
+  <path d="M34 34H62a28 28 0 0 1 -28 28Z" fill="#AA8B53"/>
+  <path d="M16 16H48V48" fill="none" stroke="#812231" stroke-width="2"/>
+  <path d="M34 16H48V30" fill="none" stroke="#FFF" stroke-width="2"/>
+  <circle cx="16" cy="16" r="5" fill="#812231"/>
+  <circle cx="48" cy="16" r="4" fill="#FFF"/>
+  <circle cx="48" cy="48" r="4" fill="#812231"/>
 </svg>
